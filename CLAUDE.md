@@ -19,6 +19,10 @@ change it: tell Faris and let him decide. The only additions are the interactive
 ```
 index.html                course map: chapters -> parts -> sections, progress, continue
 part.html?p=1.1           one part per page: chapter/part header, notes, figures, visuals, journey rail, prev/next
+pdf.html?doc=notes&page=N in-page PDF viewer (pdf.js 3.11.174 from jsdelivr, src/pdfview.js) with page jump, zoom, download
+exams.html                past exams (src/exams.js): view / download each paper and its solutions, questions -> parts
+src/docs.js               DOCS (every viewable PDF: notes, exam papers, solutions) and EXAMS (one entry per past exam)
+exams/                    past exam PDFs as Faris supplied them (add a file here + an entry in src/docs.js)
 src/theme.css             tokens; box legend colours (red = key definitions/results, blue = why it matters in ML,
                           amber = additions/clarifications); visual colour language (shared with the Atlas)
 src/site.css              shell + compact PDF-like notes styles + visual frames

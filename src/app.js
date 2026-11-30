@@ -126,7 +126,7 @@ async function main() {
   const first = part.ch.parts[0].id === part.id;
   const nViz = (notes.match(/^:::viz /gm) || []).length;
   $('#head').innerHTML = (first ? `<div class="ch-ban"><div class="k">Chapter ${part.ch.n}</div><h1>${part.ch.n} · ${esc(part.ch.title)}</h1><p>${inline(part.ch.intro)}</p></div>` : '') +
-    `<div class="part-h"><div class="k">Part ${part.id}</div><h2>${esc(part.title)}</h2><div class="meta"><span>PDF pp. ${part.page}–${part.end}</span><span>${part.sections.length} sections</span>${nViz ? `<span>${nViz} interactive visuals</span>` : ''}<a href="reference/MLR570_Course_Notes.pdf#page=${part.page}" target="_blank" rel="noopener">open the PDF</a></div></div>`;
+    `<div class="part-h"><div class="k">Part ${part.id}</div><h2>${esc(part.title)}</h2><div class="meta"><span>PDF pp. ${part.page}–${part.end}</span><span>${part.sections.length} sections</span>${nViz ? `<span>${nViz} interactive visuals</span>` : ''}<a href="pdf.html?doc=notes&page=${part.page}">open the PDF</a></div></div>`;
 
   const ctx = { secs: [], viz: [], page: n => part.sections.find(s => s.n === n)?.page };
   const root = $('#notes');
