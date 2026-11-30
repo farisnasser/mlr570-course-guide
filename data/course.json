@@ -1,170 +1,170 @@
 {
  "title": "MLR 570 Course Notes",
- "pdfPages": 119,
+ "pdfPages": 184,
  "chapters": [
   {
    "n": 1,
    "title": "Mathematical Background",
-   "page": 5,
+   "page": 7,
    "intro": "Everything the rest of the course assumes you already know, gathered in one place, with the reason each piece matters for machine learning attached to it.",
    "parts": [
     {
      "id": "1.1",
      "title": "Linear Algebra",
-     "page": 5,
+     "page": 7,
      "sections": [
       {
        "n": "1.1.1",
        "title": "Matrices as Linear Transformations",
-       "page": 5
+       "page": 7
       },
       {
        "n": "1.1.2",
        "title": "Rank",
-       "page": 7
+       "page": 9
       },
       {
        "n": "1.1.3",
        "title": "Rank–Nullity and the Null Space",
-       "page": 9
+       "page": 11
       },
       {
        "n": "1.1.4",
        "title": "Common Types of Matrices",
-       "page": 11
+       "page": 13
       },
       {
        "n": "1.1.5",
        "title": "Eigenvectors and Eigenvalues",
-       "page": 12
+       "page": 14
       },
       {
        "n": "1.1.6",
        "title": "Diagonalization",
-       "page": 13
+       "page": 15
       },
       {
        "n": "1.1.7",
        "title": "Norms",
-       "page": 15
+       "page": 17
       },
       {
        "n": "1.1.8",
        "title": "Singular Value Decomposition (SVD)",
-       "page": 18
+       "page": 20
       },
       {
        "n": "1.1.9",
        "title": "Quick Reference",
-       "page": 19
+       "page": 21
       }
      ],
-     "end": 22,
+     "end": 24,
      "ready": true,
      "visuals": 11
     },
     {
      "id": "1.2",
      "title": "Probability & Statistics",
-     "page": 23,
+     "page": 25,
      "sections": [
       {
        "n": "1.2.1",
        "title": "A Single Random Variable",
-       "page": 23
+       "page": 25
       },
       {
        "n": "1.2.2",
        "title": "Moments",
-       "page": 25
+       "page": 27
       },
       {
        "n": "1.2.3",
        "title": "Two Random Variables: Joint Distributions",
-       "page": 28
+       "page": 30
       },
       {
        "n": "1.2.4",
        "title": "Conditional Probability Distributions",
-       "page": 29
+       "page": 31
       },
       {
        "n": "1.2.5",
        "title": "Independence",
-       "page": 30
+       "page": 32
       },
       {
        "n": "1.2.6",
        "title": "Expectation with Two Random Variables",
-       "page": 31
+       "page": 33
       },
       {
        "n": "1.2.7",
        "title": "Covariance and Correlation",
-       "page": 33
+       "page": 35
       },
       {
        "n": "1.2.8",
        "title": "Conditional Expectation",
-       "page": 35
+       "page": 37
       },
       {
        "n": "1.2.9",
        "title": "Putting It All Together: Discrete vs Continuous",
-       "page": 36
+       "page": 38
       },
       {
        "n": "1.2.10",
        "title": "Quick Reference",
-       "page": 36
+       "page": 38
       }
      ],
-     "end": 37,
+     "end": 39,
      "ready": true,
      "visuals": 9
     },
     {
      "id": "1.3",
      "title": "Calculus & Optimization",
-     "page": 38,
+     "page": 40,
      "sections": [
       {
        "n": "1.3.1",
        "title": "Limits & Derivatives",
-       "page": 38
+       "page": 40
       },
       {
        "n": "1.3.2",
        "title": "Partial Derivatives & Gradients",
-       "page": 39
+       "page": 41
       },
       {
        "n": "1.3.3",
        "title": "Vector & Matrix Derivatives",
-       "page": 40
+       "page": 42
       },
       {
        "n": "1.3.4",
        "title": "The Chain Rule",
-       "page": 42
+       "page": 44
       },
       {
        "n": "1.3.5",
        "title": "Matrix Calculus Identities",
-       "page": 45
+       "page": 47
       },
       {
        "n": "1.3.6",
        "title": "Convexity & Optimization",
-       "page": 46
+       "page": 48
       },
       {
        "n": "1.3.7",
        "title": "Quick Reference",
-       "page": 48
+       "page": 50
       }
      ],
-     "end": 49,
+     "end": 51,
      "ready": true,
      "visuals": 7
     }
@@ -173,166 +173,166 @@
   {
    "n": 2,
    "title": "Data Fundamentals",
-   "page": 50,
+   "page": 52,
    "intro": "Everything that happens before you fit a model and everything that happens after: preparing data, measuring similarity, and judging honestly whether the result works.",
    "parts": [
     {
      "id": "2.1",
      "title": "Data Preprocessing",
-     "page": 50,
+     "page": 52,
      "sections": [
       {
        "n": "2.1.1",
        "title": "Why Preprocess at All?",
-       "page": 50
+       "page": 52
       },
       {
        "n": "2.1.2",
        "title": "Aggregation",
-       "page": 51
+       "page": 53
       },
       {
        "n": "2.1.3",
        "title": "Sampling",
-       "page": 52
+       "page": 54
       },
       {
        "n": "2.1.4",
        "title": "Normalization",
-       "page": 53
+       "page": 55
       },
       {
        "n": "2.1.5",
        "title": "Encoding",
-       "page": 54
+       "page": 56
       },
       {
        "n": "2.1.6",
        "title": "Discretization",
-       "page": 55
+       "page": 57
       },
       {
        "n": "2.1.7",
        "title": "Dimensionality Reduction",
-       "page": 56
+       "page": 58
       },
       {
        "n": "2.1.8",
        "title": "Principal Component Analysis (PCA)",
-       "page": 56
+       "page": 58
       },
       {
        "n": "2.1.9",
        "title": "Feature Selection",
-       "page": 60
+       "page": 62
       },
       {
        "n": "2.1.10",
        "title": "Quick Reference",
-       "page": 60
+       "page": 62
       }
      ],
-     "end": 62,
+     "end": 64,
      "ready": true,
      "visuals": 7
     },
     {
      "id": "2.2",
      "title": "Similarity Measures",
-     "page": 63,
+     "page": 65,
      "sections": [
       {
        "n": "2.2.1",
        "title": "Pearson Correlation",
-       "page": 63
+       "page": 65
       },
       {
        "n": "2.2.2",
        "title": "Euclidean and Manhattan Distance",
-       "page": 64
+       "page": 66
       },
       {
        "n": "2.2.3",
        "title": "The Curse of Dimensionality",
-       "page": 65
+       "page": 67
       },
       {
        "n": "2.2.4",
        "title": "Cosine Similarity",
-       "page": 66
+       "page": 68
       },
       {
        "n": "2.2.5",
        "title": "Jaccard Similarity",
-       "page": 67
+       "page": 69
       },
       {
        "n": "2.2.6",
        "title": "Comparative Summary",
-       "page": 67
+       "page": 69
       },
       {
        "n": "2.2.7",
        "title": "Quick Reference",
-       "page": 67
+       "page": 69
       }
      ],
-     "end": 68,
+     "end": 70,
      "ready": true,
      "visuals": 5
     },
     {
      "id": "2.3",
      "title": "Model Evaluation",
-     "page": 69,
+     "page": 71,
      "sections": [
       {
        "n": "2.3.1",
        "title": "Training, Validation, and Testing",
-       "page": 69
+       "page": 71
       },
       {
        "n": "2.3.2",
        "title": "Underfitting and Overfitting",
-       "page": 70
+       "page": 72
       },
       {
        "n": "2.3.3",
        "title": "K-Fold Cross-Validation",
-       "page": 71
+       "page": 73
       },
       {
        "n": "2.3.4",
        "title": "Classification Metrics",
-       "page": 72
+       "page": 74
       },
       {
        "n": "2.3.5",
        "title": "F1 and the Harmonic Mean",
-       "page": 73
+       "page": 75
       },
       {
        "n": "2.3.6",
        "title": "The Decision Threshold",
-       "page": 73
+       "page": 75
       },
       {
        "n": "2.3.7",
        "title": "Weighted F-beta",
-       "page": 74
+       "page": 76
       },
       {
        "n": "2.3.8",
        "title": "Regression Metrics: MSE and MAE",
-       "page": 74
+       "page": 76
       },
       {
        "n": "2.3.9",
        "title": "Quick Reference",
-       "page": 75
+       "page": 77
       }
      ],
-     "end": 76,
+     "end": 78,
      "ready": true,
      "visuals": 5
     }
@@ -341,233 +341,544 @@
   {
    "n": 3,
    "title": "Supervised Learning",
-   "page": 77,
+   "page": 79,
    "intro": "The models themselves, taken apart one by one: what each one optimizes, where its formula comes from, and the geometry behind it.",
    "parts": [
     {
      "id": "3.1",
      "title": "Hard-Margin SVM",
-     "page": 77,
+     "page": 79,
      "sections": [
       {
        "n": "3.1.1",
        "title": "Why SVM? From “a separator” to the best separator",
-       "page": 77
+       "page": 79
       },
       {
        "n": "3.1.2",
        "title": "Rebuilding the Line Geometry from First Principles",
-       "page": 77
+       "page": 79
       },
       {
        "n": "3.1.3",
        "title": "Distance from a Point to a Hyperplane",
-       "page": 79
+       "page": 81
       },
       {
        "n": "3.1.4",
        "title": "SVM Margin Geometry",
-       "page": 80
+       "page": 82
       },
       {
        "n": "3.1.5",
        "title": "Why We Need the Hard-Margin Constraint",
-       "page": 82
+       "page": 84
       },
       {
        "n": "3.1.6",
        "title": "Hard-Margin SVM Primal Problem",
-       "page": 83
+       "page": 85
       },
       {
        "n": "3.1.7",
        "title": "Lagrange Multipliers: Putting the Constraints into One Function",
-       "page": 83
+       "page": 85
       },
       {
        "n": "3.1.8",
        "title": "From the Lagrangian to the Dual Problem",
-       "page": 84
+       "page": 86
       },
       {
        "n": "3.1.9",
        "title": "Why Does the Dual Maximize?",
-       "page": 85
+       "page": 87
       },
       {
        "n": "3.1.10",
        "title": "Final Hard-Margin Dual Problem",
-       "page": 87
+       "page": 89
       },
       {
        "n": "3.1.11",
        "title": "Support Vectors and the Geometry of the Final Classifier",
-       "page": 87
+       "page": 89
       },
       {
        "n": "3.1.12",
        "title": "Lecture Worked Example",
-       "page": 88
+       "page": 90
       },
       {
        "n": "3.1.13",
        "title": "Quick Reference",
-       "page": 88
+       "page": 90
       }
      ],
-     "end": 90,
+     "end": 92,
      "ready": true,
      "visuals": 3
     },
     {
      "id": "3.2",
      "title": "Linear Regression: OLS, WLS & Ridge",
-     "page": 91,
+     "page": 93,
      "sections": [
       {
        "n": "3.2.1",
        "title": "Ordinary Least Squares (OLS): What Are We Solving?",
-       "page": 91
+       "page": 93
       },
       {
        "n": "3.2.2",
        "title": "Deriving the OLS Gradient from First Principles",
-       "page": 92
+       "page": 94
       },
       {
        "n": "3.2.3",
        "title": "The Geometry of OLS: the Normal Equations Come from the Picture",
-       "page": 93
+       "page": 95
       },
       {
        "n": "3.2.4",
        "title": "OLS Numerical Example from the Lecture",
-       "page": 95
+       "page": 97
       },
       {
        "n": "3.2.5",
        "title": "Homoscedasticity vs. Heteroscedasticity",
-       "page": 95
+       "page": 97
       },
       {
        "n": "3.2.6",
        "title": "Weighted Least Squares (WLS)",
-       "page": 96
+       "page": 98
       },
       {
        "n": "3.2.7",
        "title": "Ridge Regression: a Different Problem",
-       "page": 97
+       "page": 99
       },
       {
        "n": "3.2.8",
        "title": "Ridge Objective and Closed-Form Solution",
-       "page": 98
+       "page": 100
       },
       {
        "n": "3.2.9",
        "title": "Ridge Worked Example from the Lecture",
-       "page": 98
+       "page": 100
       },
       {
        "n": "3.2.10",
        "title": "Quick Reference",
-       "page": 99
+       "page": 101
       }
      ],
-     "end": 101,
+     "end": 103,
      "ready": true,
      "visuals": 3
     },
     {
      "id": "3.3",
      "title": "Nonlinear Models, Kernels & k-NN",
-     "page": 102,
+     "page": 104,
      "sections": [
       {
        "n": "3.3.1",
        "title": "Why Linear Models Need Help",
-       "page": 102
+       "page": 104
       },
       {
        "n": "3.3.2",
        "title": "Nonlinear Feature Mappings",
-       "page": 103
+       "page": 105
       },
       {
        "n": "3.3.3",
        "title": "Polynomial Features Before Polynomial Kernels",
-       "page": 104
+       "page": 106
       },
       {
        "n": "3.3.4",
        "title": "The Polynomial Kernel, Built from First Principles",
-       "page": 104
+       "page": 106
       },
       {
        "n": "3.3.5",
        "title": "Why Dot Products Let Us Kernelize the Perceptron",
-       "page": 106
+       "page": 108
       },
       {
        "n": "3.3.6",
        "title": "RBF / Gaussian Kernel",
-       "page": 108
+       "page": 110
       },
       {
        "n": "3.3.7",
        "title": "Local versus Global Geometry",
-       "page": 109
+       "page": 111
       },
       {
        "n": "3.3.8",
        "title": "Polynomial versus RBF: What Each Kernel Assumes",
-       "page": 110
+       "page": 112
       },
       {
        "n": "3.3.9",
        "title": "Exponential / Laplacian Kernel",
-       "page": 110
+       "page": 112
       },
       {
        "n": "3.3.10",
        "title": "What Makes a Kernel Valid?",
-       "page": 111
+       "page": 113
       },
       {
        "n": "3.3.11",
        "title": "Kernel Least Squares / Kernel Ridge Regression",
-       "page": 111
+       "page": 113
       },
       {
        "n": "3.3.12",
        "title": "k-Nearest Neighbors (k-NN)",
-       "page": 114
+       "page": 116
       },
       {
        "n": "3.3.13",
        "title": "The Meaning of Bias and Variance in k-NN",
-       "page": 116
+       "page": 118
       },
       {
        "n": "3.3.14",
        "title": "Choosing k: the Elbow / Minimum-Error Region",
-       "page": 116
+       "page": 118
       },
       {
        "n": "3.3.15",
        "title": "k-NN Computational Cost and the Curse of Dimensionality",
-       "page": 117
+       "page": 119
       },
       {
        "n": "3.3.16",
        "title": "Quick Reference",
-       "page": 118
+       "page": 120
       }
      ],
-     "end": 119,
+     "end": 121,
      "ready": true,
      "visuals": 8
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Decision Trees & Neural Networks",
+   "page": 122,
+   "intro": "Two very different ways to build a nonlinear model: a tree that asks one simple question at a time, and a network that learns its own features through layers of weights.",
+   "parts": [
+    {
+     "id": "4.1",
+     "title": "Decision Trees",
+     "page": 122,
+     "sections": [
+      {
+       "n": "4.1.1",
+       "title": "What a Decision Tree Is",
+       "page": 122
+      },
+      {
+       "n": "4.1.2",
+       "title": "Building the Tree by Hand: Follow the Samples",
+       "page": 123
+      },
+      {
+       "n": "4.1.3",
+       "title": "When Do We Stop? The Three Base Cases",
+       "page": 125
+      },
+      {
+       "n": "4.1.4",
+       "title": "The Real Problem: Which Feature Should We Test?",
+       "page": 126
+      },
+      {
+       "n": "4.1.5",
+       "title": "Shannon Entropy: Measuring Uncertainty",
+       "page": 127
+      },
+      {
+       "n": "4.1.6",
+       "title": "Information Gain: How Much Did a Feature Help?",
+       "page": 128
+      },
+      {
+       "n": "4.1.7",
+       "title": "Full Feature-Selection Example: Choose the Root",
+       "page": 128
+      },
+      {
+       "n": "4.1.8",
+       "title": "Recursive Information Gain: Continue the Tree",
+       "page": 130
+      },
+      {
+       "n": "4.1.9",
+       "title": "ID3 as an Algorithm",
+       "page": 131
+      },
+      {
+       "n": "4.1.10",
+       "title": "Continuous / Real-Valued Features",
+       "page": 132
+      },
+      {
+       "n": "4.1.11",
+       "title": "Alternative Split Criterion: Gini Impurity",
+       "page": 133
+      },
+      {
+       "n": "4.1.12",
+       "title": "Further Reading: Tsallis Entropy Unifies Split Criteria",
+       "page": 134
+      },
+      {
+       "n": "4.1.13",
+       "title": "Overfitting in Decision Trees",
+       "page": 135
+      },
+      {
+       "n": "4.1.14",
+       "title": "Pre-Pruning: Stop Before the Tree Becomes Too Complex",
+       "page": 136
+      },
+      {
+       "n": "4.1.15",
+       "title": "Post-Pruning: Grow First, Simplify Later",
+       "page": 136
+      },
+      {
+       "n": "4.1.16",
+       "title": "Pre-Pruning vs. Post-Pruning",
+       "page": 137
+      },
+      {
+       "n": "4.1.17",
+       "title": "Cost-Complexity Pruning (CART)",
+       "page": 137
+      },
+      {
+       "n": "4.1.18",
+       "title": "Quick Reference",
+       "page": 137
+      }
+     ],
+     "end": 139,
+     "ready": true,
+     "visuals": 4
+    },
+    {
+     "id": "4.2",
+     "title": "Neural Networks",
+     "page": 140,
+     "sections": [
+      {
+       "n": "4.2.1",
+       "title": "Why Neural Networks? The Bridge from Earlier Models",
+       "page": 140
+      },
+      {
+       "n": "4.2.2",
+       "title": "Architecture and Notation: the 3→4→2 Running Example",
+       "page": 141
+      },
+      {
+       "n": "4.2.3",
+       "title": "The Forward Pass, One Layer at a Time",
+       "page": 143
+      },
+      {
+       "n": "4.2.4",
+       "title": "Why We Need Nonlinear Activation Functions",
+       "page": 144
+      },
+      {
+       "n": "4.2.5",
+       "title": "Output Layers and Loss Functions",
+       "page": 145
+      },
+      {
+       "n": "4.2.6",
+       "title": "Entropy, Cross-Entropy, and Why They Become a Loss",
+       "page": 146
+      },
+      {
+       "n": "4.2.7",
+       "title": "The Softmax Derivative in Full Detail",
+       "page": 147
+      },
+      {
+       "n": "4.2.8",
+       "title": "The Key Cancellation: Softmax + Cross-Entropy",
+       "page": 148
+      },
+      {
+       "n": "4.2.9",
+       "title": "Activation Functions for Hidden Layers",
+       "page": 149
+      },
+      {
+       "n": "4.2.10",
+       "title": "Backpropagation: Follow the Computational Graph",
+       "page": 151
+      },
+      {
+       "n": "4.2.11",
+       "title": "What Backpropagation Actually Gives Us",
+       "page": 158
+      },
+      {
+       "n": "4.2.12",
+       "title": "Mini-Batch Backpropagation",
+       "page": 158
+      },
+      {
+       "n": "4.2.13",
+       "title": "Optimization Algorithms: What Happens After Backprop?",
+       "page": 159
+      },
+      {
+       "n": "4.2.14",
+       "title": "Weight Initialization: Why Random Is Not Enough",
+       "page": 160
+      },
+      {
+       "n": "4.2.15",
+       "title": "Vanishing and Exploding Gradients",
+       "page": 162
+      },
+      {
+       "n": "4.2.16",
+       "title": "Depth vs. Width",
+       "page": 162
+      },
+      {
+       "n": "4.2.17",
+       "title": "Full Conceptual Example: XOR",
+       "page": 162
+      },
+      {
+       "n": "4.2.18",
+       "title": "A Complete Training Pass: the Whole Story in Order",
+       "page": 163
+      },
+      {
+       "n": "4.2.19",
+       "title": "Exam-Style Derivation Checklist",
+       "page": 164
+      },
+      {
+       "n": "4.2.20",
+       "title": "Quick Reference",
+       "page": 164
+      }
+     ],
+     "end": 166,
+     "ready": true,
+     "visuals": 5
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Convolutional Neural Networks",
+   "page": 167,
+   "intro": "The same neuron from §4.2, but each one looks only at a small patch of the image and reuses the same weights everywhere.",
+   "parts": [
+    {
+     "id": "5.1",
+     "title": "Convolutional Neural Networks",
+     "page": 167,
+     "sections": [
+      {
+       "n": "5.1.1",
+       "title": "Zoom Out First: What a CNN Is Doing",
+       "page": 167
+      },
+      {
+       "n": "5.1.2",
+       "title": "From an ANN Neuron to a Convolutional Neuron",
+       "page": 168
+      },
+      {
+       "n": "5.1.3",
+       "title": "Filters, Full Depth, and Activation Maps",
+       "page": 169
+      },
+      {
+       "n": "5.1.4",
+       "title": "Spatial Arrangement: Depth, Stride, and Zero Padding",
+       "page": 171
+      },
+      {
+       "n": "5.1.5",
+       "title": "Parameter Sharing: Why CNNs Do Not Explode in Size",
+       "page": 173
+      },
+      {
+       "n": "5.1.6",
+       "title": "Where ReLU Fits: We Are Still Inside the Convolutional Network",
+       "page": 174
+      },
+      {
+       "n": "5.1.7",
+       "title": "Dilated Convolution: Larger Context Without a Larger Filter",
+       "page": 174
+      },
+      {
+       "n": "5.1.8",
+       "title": "Pooling: Spatial Downsampling Without Learned Weights",
+       "page": 175
+      },
+      {
+       "n": "5.1.9",
+       "title": "The Fully Connected Layer and When Flattening Happens",
+       "page": 176
+      },
+      {
+       "n": "5.1.10",
+       "title": "Converting Fully Connected Layers to Convolutional Layers",
+       "page": 176
+      },
+      {
+       "n": "5.1.11",
+       "title": "Practical CNN Layer-Sizing Patterns",
+       "page": 177
+      },
+      {
+       "n": "5.1.12",
+       "title": "A Complete Shape and Parameter Worked Example",
+       "page": 178
+      },
+      {
+       "n": "5.1.13",
+       "title": "CNN Architecture History Required for MLR570",
+       "page": 179
+      },
+      {
+       "n": "5.1.14",
+       "title": "One Final End-to-End Example",
+       "page": 182
+      },
+      {
+       "n": "5.1.15",
+       "title": "Quick Reference",
+       "page": 182
+      }
+     ],
+     "end": 184,
+     "ready": true,
+     "visuals": 4
     }
    ]
   }

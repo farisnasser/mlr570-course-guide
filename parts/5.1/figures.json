@@ -1,0 +1,11 @@
+[
+ {"id": "two-neurons", "page": 169, "rect": [115, 212, 480, 361], "label": "Regular ANN neuron next to a convolutional neuron: a local patch and a same-shape filter give one scalar z_ij"},
+ {"id": "conv-layer", "page": 170, "rect": [161, 369, 435, 475], "label": "A convolutional layer: input volume, full-depth filters, one activation map each, stacked into depth K"},
+ {"id": "stride", "page": 171, "rect": [133, 492, 462, 564], "label": "A width-3 filter on a width-7 input: stride 1 gives 5 windows, stride 2 gives 3"},
+ {"id": "cnn-pipeline", "page": 174, "rect": [141, 542, 455, 641], "label": "Input volume, CONV, ReLU, POOL, CONV, ReLU (still spatial), then Flatten, FC, Output"},
+ {"id": "dilation", "page": 175, "rect": [156, 261, 439, 323], "label": "Normal filter samples adjacent inputs; dilation 2 samples x0, x2, x4"},
+ {"id": "maxpool", "page": 175, "rect": [215, 689, 381, 785], "label": "Max pooling a 4x4 slice with a 2x2 window and stride 2 gives 6, 8, 3, 4"},
+ {"id": "receptive-field", "page": 180, "rect": [217, 326, 378, 397], "label": "Two stacked 3x3 layers cover a 5x5 input region"},
+ {"id": "inception", "page": 180, "rect": [160, 625, 435, 737], "label": "Inception module: four parallel branches concatenated along channels"},
+ {"id": "resblock", "page": 181, "rect": [166, 318, 429, 432], "label": "Residual block: Conv, ReLU, Conv branch added to the identity shortcut"}
+]

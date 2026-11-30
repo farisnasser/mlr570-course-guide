@@ -1,6 +1,6 @@
 # Visual plan — MLR570 Course Guide
 
-Source: `reference/MLR570_Course_Notes.pdf` (119 pp., 3 chapters / 9 parts). Read in full before planning.
+Source: `reference/MLR570_Course_Notes.pdf` (184 pp., 5 chapters / 12 parts). Read in full before planning.
 
 Rules every visual follows
 - Adds no information. Labels, captions and readouts use only the notes' own terms, symbols and numbers; one caption line says what to drag.
@@ -99,3 +99,22 @@ boundaries), Mathigon (step-by-step reveals).
 5. **Kernel validity (3.3.10)** — Gram-matrix eigenvalues for chosen points and kernel (PSD check).
 6. **Kernel ridge regression (3.3.11)** — 1D data: OLS line vs RBF kernel regression; $\alpha_iK(x_i,x)$ bumps summing to the prediction; $\gamma$, $\lambda$ sliders.
 7. **k-NN (3.3.12–3.3.15)** — query star with $k=5$ (3 red, 2 blue); decision regions vs $k$; weighted vote flip (distances 1, 2, 4); k-NN regression from $k=1$ to large $k$; validation MSE vs $k$; nearest/farthest/average distance vs $d$ simulation.
+
+## Part 4.1 Decision Trees (pp. 122–139)
+1. **ID3 on Play Tennis (4.1.7–4.1.9)** — click a node, split it on any remaining feature; live information gains as bars ($H_{\text{before}}=0.940$; 0.247, 0.152, 0.048, 0.029 at the root); "run ID3" grows the 5-leaf tree.
+2. **Threshold search (4.1.10)** — the five temperatures; drag $\theta$, Gain($\theta$) as a step function; only the label-change midpoint 21.4 is a candidate (gain 0.971).
+3. **Impurity curves (4.1.11–4.1.12)** — $H(p)$, Gini $2p(1-p)$ and Tsallis $S_q$ on one axis; drag $p$ (opens at $9/14$: 0.940, 0.459), slide $q$ ($q\to1$ entropy, $q=2$ Gini).
+4. **Depth and overfitting (4.1.13–4.1.15)** — a real Gini CART grown on noisy circle data (seeded); depth slider shows axis-aligned regions and train vs validation accuracy.
+
+## Part 4.2 Neural Networks (pp. 140–166)
+1. **Softmax + cross-entropy (4.2.5–4.2.8)** — drag logits; $\mathbf o$, $L=-\ln o_{\text{true}}$, $\boldsymbol\delta=\mathbf o-\mathbf p$ and the 2-class Jacobian; opens on $\mathbf z=(2,1)$: 0.731/0.269, $\delta=(-0.269,0.269)$, $J$ entries 0.197.
+2. **Backprop stage by stage (4.2.10)** — the notes' $2\to2\to2$ example drawn as a network; stages forward/A/B/D/E/F show exactly the worked numbers; SGD step applies the gradients.
+3. **Activation derivatives (4.2.9, 4.2.15)** — $f$, $f'$ for sigmoid/tanh/ReLU/leaky; factor $\lvert wf'(z)\rvert^n$ on a log scale ($0.25^{10}\approx9.5\times10^{-7}$, $1.5^{10}\approx58$).
+4. **Initialization (4.2.14)** — 10 layers of width 100, seeded weights: measured Var($z^{(\ell)}$) per layer for too small / Xavier / He / too big, ReLU or tanh.
+5. **XOR (4.2.17)** — a real $2\to8\to8\to2$ ReLU network trained live (He init, mini-batch SGD with momentum); output probability map and every hidden neuron's activation map; loss curve.
+
+## Part 5.1 Convolutional Neural Networks (pp. 167–184)
+1. **Sliding filter (5.1.3–5.1.4)** — opens on the notes' $3\times6$ edge example and vertical-edge filter ($Y=[0\ 3\ 3\ 0]$); stride/padding sliders, the output-size formula with an integer check, one cell's dot product.
+2. **Pooling (5.1.8)** — the notes' $4\times4$ slice; max ↔ average, window/stride; hover a cell to see its window (6 8 / 3 4; 3.25 5.25 / 2 2).
+3. **Receptive field (5.1.13 VGG)** — $n$ stacked $3\times3$ layers and dilation; covered input cells per layer; $(2n+1)^2$ and $18C^2$ vs $25C^2$.
+4. **Shape and parameter tracker (5.1.12, 5.1.14)** — the notes' end-to-end, worked, AlexNet conv 1 and FC-as-conv stacks drawn as volumes; change $K,F,S,P$ (896, 18,496, 4096, 448, 34,944).

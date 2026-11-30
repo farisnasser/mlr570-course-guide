@@ -1,7 +1,7 @@
 [
  {
   "id": "grid-before-after",
-  "page": 5,
+  "page": 7,
   "rect": [
    145,
    468,
@@ -12,7 +12,7 @@
  },
  {
   "id": "three-cases",
-  "page": 8,
+  "page": 10,
   "rect": [
    138,
    432,
@@ -23,7 +23,7 @@
  },
  {
   "id": "data-matrix",
-  "page": 8,
+  "page": 10,
   "rect": [
    100,
    616,
@@ -34,7 +34,7 @@
  },
  {
   "id": "houses-scatter",
-  "page": 9,
+  "page": 11,
   "rect": [
    92,
    346,
@@ -45,7 +45,7 @@
  },
  {
   "id": "null-line",
-  "page": 10,
+  "page": 12,
   "rect": [
    360,
    462,
@@ -56,7 +56,7 @@
  },
  {
   "id": "ramp",
-  "page": 13,
+  "page": 15,
   "rect": [
    386,
    610,
@@ -67,7 +67,7 @@
  },
  {
   "id": "norm-shapes",
-  "page": 17,
+  "page": 19,
   "rect": [
    134,
    80,
@@ -78,7 +78,7 @@
  },
  {
   "id": "contours",
-  "page": 17,
+  "page": 19,
   "rect": [
    354,
    550,
@@ -89,7 +89,7 @@
  },
  {
   "id": "svd-strip",
-  "page": 18,
+  "page": 20,
   "rect": [
    144,
    220,
