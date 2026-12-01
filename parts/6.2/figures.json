@@ -1,7 +1,7 @@
 [
- {"id": "ae-pipeline", "page": 203, "rect": [136, 367, 459, 429], "label": "Autoencoder pipeline: x to encoder E to latent z (bottleneck, k much smaller than d) to decoder G to x-hat"},
- {"id": "dae", "page": 204, "rect": [135, 617, 460, 690], "label": "Denoising autoencoder: clean x is corrupted, the network reconstructs, and the target is the clean x"},
- {"id": "sparse-bars", "page": 205, "rect": [94, 357, 501, 442], "label": "Latent activations for target activity rho = 0.05, 0.1 and 0.5"},
- {"id": "vae-diagram", "page": 206, "rect": [144, 199, 451, 292], "label": "VAE: encoder outputs mu(x) and sigma(x); z = mu + sigma times epsilon; decoder outputs x-hat"},
- {"id": "prior", "page": 207, "rect": [229, 304, 366, 439], "label": "400 samples from the standard normal prior N(0, I)"}
+ {"id": "ae-pipeline", "page": 224, "rect": [136, 367, 459, 429], "label": "Autoencoder pipeline: x to encoder E to latent z (bottleneck, k much smaller than d) to decoder G to x-hat"},
+ {"id": "dae", "page": 225, "rect": [135, 617, 460, 690], "label": "Denoising autoencoder: clean x is corrupted, the network reconstructs, and the target is the clean x"},
+ {"id": "sparse-bars", "page": 226, "rect": [94, 357, 501, 442], "label": "Latent activations for target activity rho = 0.05, 0.1 and 0.5"},
+ {"id": "vae-diagram", "page": 227, "rect": [144, 199, 451, 292], "label": "VAE: encoder outputs mu(x) and sigma(x); z = mu + sigma times epsilon; decoder outputs x-hat"},
+ {"id": "prior", "page": 228, "rect": [229, 304, 366, 439], "label": "400 samples from the standard normal prior N(0, I)"}
 ]

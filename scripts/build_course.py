@@ -21,11 +21,11 @@ def clean(t):
     return t.replace("``", "“").replace("''", "”").replace("�", "–").strip()
 
 
-def chapter_intro(doc, page):
-    """The sentence(s) under the 'n · Title' chapter heading, up to 'PART'."""
-    text = doc[page - 1].get_text()
-    m = re.search(r"\d+ · [^\n]+\n(.*?)\nPART ", text, re.S)
-    return " ".join(m.group(1).split()) if m else ""
+def chapter_intro(doc, page, title):
+    """The sentence(s) under the 'n · Title' chapter heading, up to 'PART' (the heading may wrap)."""
+    text = " ".join(doc[page - 1].get_text().split())
+    m = re.search(r"\d+ · " + re.escape(" ".join(title.split())) + r" (.*?) PART ", text)
+    return m.group(1).strip() if m else ""
 
 
 def main():
@@ -35,7 +35,7 @@ def main():
         title = clean(title)
         if level == 1:
             chapters.append({"n": len(chapters) + 1, "title": title, "page": page,
-                             "intro": chapter_intro(doc, page), "parts": []})
+                             "intro": chapter_intro(doc, page, title), "parts": []})
         elif level == 2:
             ch = chapters[-1]
             pid = f"{ch['n']}.{len(ch['parts']) + 1}"

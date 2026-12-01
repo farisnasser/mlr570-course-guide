@@ -1,6 +1,6 @@
 {
  "title": "MLR 570 Course Notes",
- "pdfPages": 209,
+ "pdfPages": 230,
  "chapters": [
   {
    "n": 1,
@@ -791,9 +791,9 @@
   },
   {
    "n": 5,
-   "title": "Convolutional Neural Networks",
+   "title": "Convolutional & Recurrent Neural Networks",
    "page": 168,
-   "intro": "The same neuron from §4.2, but each one looks only at a small patch of the image and reuses the same weights everywhere.",
+   "intro": "The same neuron from §4.2, reused two ways. In a CNN (§5.1) each neuron looks only at a small patch of the image and reuses the same weights everywhere; in an RNN (§5.2) one cell is reused at every time step and carries a hidden state forward.",
    "parts": [
     {
      "id": "5.1",
@@ -879,132 +879,202 @@
      "end": 185,
      "ready": true,
      "visuals": 4
+    },
+    {
+     "id": "5.2",
+     "title": "Recurrent Neural Networks",
+     "page": 186,
+     "sections": [
+      {
+       "n": "5.2.1",
+       "title": "Why Recurrent Neural Networks?",
+       "page": 186
+      },
+      {
+       "n": "5.2.2",
+       "title": "Vanilla RNN: Forward Computation",
+       "page": 187
+      },
+      {
+       "n": "5.2.3",
+       "title": "Worked Example: Character-Level Prediction",
+       "page": 190
+      },
+      {
+       "n": "5.2.4",
+       "title": "Activation Functions in RNNs",
+       "page": 193
+      },
+      {
+       "n": "5.2.5",
+       "title": "Backpropagation Through Time (BPTT)",
+       "page": 193
+      },
+      {
+       "n": "5.2.6",
+       "title": "Vanishing and Exploding Gradients",
+       "page": 197
+      },
+      {
+       "n": "5.2.7",
+       "title": "Long Short-Term Memory (LSTM)",
+       "page": 199
+      },
+      {
+       "n": "5.2.8",
+       "title": "Gated Recurrent Unit (GRU)",
+       "page": 200
+      },
+      {
+       "n": "5.2.9",
+       "title": "Worked Example: Vanilla RNN vs GRU Gradient Flow",
+       "page": 202
+      },
+      {
+       "n": "5.2.10",
+       "title": "GRU versus LSTM",
+       "page": 204
+      },
+      {
+       "n": "5.2.11",
+       "title": "Final Exam-Focused Summary",
+       "page": 204
+      },
+      {
+       "n": "5.2.12",
+       "title": "Quick Reference",
+       "page": 204
+      }
+     ],
+     "end": 206,
+     "ready": true,
+     "visuals": 3
     }
    ]
   },
   {
    "n": 6,
    "title": "Unsupervised Learning",
-   "page": 186,
+   "page": 207,
    "intro": "No labels anymore: discover groups (clustering) and discover representations (autoencoders) from the data alone.",
    "parts": [
     {
      "id": "6.1",
      "title": "Clustering",
-     "page": 186,
+     "page": 207,
      "sections": [
       {
        "n": "6.1.1",
        "title": "Unsupervised Learning: What Changes When Labels Disappear?",
-       "page": 186
+       "page": 207
       },
       {
        "n": "6.1.2",
        "title": "Clustering as an Optimization Problem",
-       "page": 187
+       "page": 208
       },
       {
        "n": "6.1.3",
        "title": "k-means Clustering",
-       "page": 188
+       "page": 209
       },
       {
        "n": "6.1.4",
        "title": "Worked k-means Example: Two Full Iterations",
-       "page": 190
+       "page": 211
       },
       {
        "n": "6.1.5",
        "title": "Limitations of k-means and k-means++",
-       "page": 193
+       "page": 214
       },
       {
        "n": "6.1.6",
        "title": "k-medoids: Replace the Mean by a Real Observation",
-       "page": 194
+       "page": 215
       },
       {
        "n": "6.1.7",
        "title": "Kernel k-means: Change the Geometry",
-       "page": 195
+       "page": 216
       },
       {
        "n": "6.1.8",
        "title": "Density-Based Clustering and DBSCAN",
-       "page": 196
+       "page": 217
       },
       {
        "n": "6.1.9",
        "title": "Worked DBSCAN Example: Three Parameter Settings",
-       "page": 197
+       "page": 218
       },
       {
        "n": "6.1.10",
        "title": "Choosing DBSCAN Parameters",
-       "page": 199
+       "page": 220
       },
       {
        "n": "6.1.11",
        "title": "HDBSCAN: DBSCAN Across Many Density Scales",
-       "page": 200
+       "page": 221
       },
       {
        "n": "6.1.12",
        "title": "Quick Reference",
-       "page": 201
+       "page": 222
       }
      ],
-     "end": 202,
+     "end": 223,
      "ready": true,
      "visuals": 4
     },
     {
      "id": "6.2",
      "title": "Autoencoders",
-     "page": 203,
+     "page": 224,
      "sections": [
       {
        "n": "6.2.1",
        "title": "Why Autoencoders?",
-       "page": 203
+       "page": 224
       },
       {
        "n": "6.2.2",
        "title": "Linear Autoencoders and the Connection to PCA",
-       "page": 204
+       "page": 225
       },
       {
        "n": "6.2.3",
        "title": "Denoising Autoencoders",
-       "page": 204
+       "page": 225
       },
       {
        "n": "6.2.4",
        "title": "Sparse Autoencoders",
-       "page": 205
+       "page": 226
       },
       {
        "n": "6.2.5",
        "title": "Variational Autoencoders (VAEs)",
-       "page": 205
+       "page": 226
       },
       {
        "n": "6.2.6",
        "title": "One-Page Conceptual Comparison",
-       "page": 207
+       "page": 228
       },
       {
        "n": "6.2.7",
        "title": "Final Exam Checklist",
-       "page": 207
+       "page": 228
       },
       {
        "n": "6.2.8",
        "title": "Quick Reference",
-       "page": 207
+       "page": 228
       }
      ],
-     "end": 209,
+     "end": 230,
      "ready": true,
      "visuals": 3
     }

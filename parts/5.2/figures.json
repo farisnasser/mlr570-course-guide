@@ -1,0 +1,12 @@
+[
+ {"id": "rnn-chain", "page": 186, "rect": [114, 325, 481, 432], "label": "Unrolled chain x_t -> s_t -> y_t with the same U, W, V at every step"},
+ {"id": "rolled-cell", "page": 187, "rect": [135, 266, 461, 329], "label": "Rolled RNN cell: s_t depends on x_t and on s_{t-1} through the W loop"},
+ {"id": "patterns", "page": 187, "rect": [69, 526, 526, 638], "label": "One-to-Many, Many-to-One, Many-to-Many supervision patterns"},
+ {"id": "unrolled", "page": 188, "rect": [83, 144, 512, 244], "label": "Rolled versus unrolled RNN: every copy uses the same U, W, V"},
+ {"id": "one-cell", "page": 189, "rect": [148, 170, 447, 249], "label": "One vanilla RNN cell: W s_{t-1} + U x_t + b_s, phi, s_t, V, y_t"},
+ {"id": "bptt-chain", "page": 194, "rect": [131, 244, 464, 361], "label": "Forward recurrence left to right, gradients flowing backward right to left"},
+ {"id": "growth-decay", "page": 198, "rect": [126, 231, 469, 394], "label": "Relative gradient magnitude for alpha rho(W) = 0.75, 1, 1.12"},
+ {"id": "lstm-flow", "page": 199, "rect": [156, 437, 439, 574], "label": "LSTM information flow: forget, write, expose; the cell-memory highway"},
+ {"id": "gru-flow", "page": 201, "rect": [156, 245, 439, 383], "label": "GRU information flow: memory-copy branch and candidate branch mixed by Z_t"},
+ {"id": "gru-multiplier", "page": 203, "rect": [90, 552, 505, 693], "label": "Relative gradient multiplier: vanilla 0.20^d, GRU memory 0.90^d, GRU moderate 0.775^d"}
+]

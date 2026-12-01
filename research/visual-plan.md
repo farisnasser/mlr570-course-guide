@@ -119,13 +119,18 @@ boundaries), Mathigon (step-by-step reveals).
 3. **Receptive field (5.1.13 VGG)** — $n$ stacked $3\times3$ layers and dilation; covered input cells per layer; $(2n+1)^2$ and $18C^2$ vs $25C^2$.
 4. **Shape and parameter tracker (5.1.12, 5.1.14)** — the notes' end-to-end, worked, AlexNet conv 1 and FC-as-conv stacks drawn as volumes; change $K,F,S,P$ (896, 18,496, 4096, 448, 34,944).
 
-## Part 6.1 Clustering (pp. 186–202)
+## Part 5.2 Recurrent Neural Networks (pp. 185–205)
+1. **H→E→L→L→O forward pass (5.2.3)** — the notes' pretrained $U, W=0.427I, V, \mathbf b_s$; step $t=1..4$: $U\mathbf x_t$, $W\mathbf s_{t-1}$, $\mathbf a_t$, $\mathbf s_t$, $\hat{\mathbf p}_t$, $\ell_t$ (1.753711, 1.991525, 2.044423, 1.037102; predictions H H H O); slider $W=wI$.
+2. **BPTT on the same example (5.2.5)** — backward from $t=4$: $\mathbf r_t$, local $V^T\mathbf r_t$ vs future $W^T\boldsymbol\delta_{t+1}$, $\boldsymbol\delta_t$; at $t=1$ the shared sums $\partial L/\partial W$, $\partial L/\partial\mathbf b_s$ (checked against finite differences).
+3. **Vanilla vs GRU multiplier (5.2.9)** — $(w\alpha)^{T-t}$ vs $g^{T-t}$, $g=(1-z)+z\alpha w_hr$, log/linear; Case 1 opens on $5.12\times10^{-7}$ vs 0.387, Case 2 on 0.775.
+
+## Part 6.1 Clustering (pp. 206–222)
 1. **k-means stepper (6.1.3–6.1.4)** — the notes' ten points from $\mathbf z^{(0)}=(1,1),(5,7)$; alternate assign/update (WCSS 77.25 → 65.52 → 63.82, $\mathbf z^{(2)}=(2.2,2.7),(6.0,7.2)$), run to convergence (43.12), drag centroids; perpendicular-bisector boundary drawn live.
 2. **k-means++ seeding (6.1.5)** — seeded blobs; click seed 1, dot size = $D(\mathbf x)^2/\sum D^2$, sample the next seeds.
 3. **Mean vs medoid (6.1.6)** — {1, 2, 3, 100} with a draggable outlier; mean 26.5, medoid 2 or 3, total-distance readout.
 4. **DBSCAN (6.1.8–6.1.9)** — the six points, $\epsilon$/minPts sliders, Case 1/2/3 presets, core/border/noise, $\epsilon$ circles, both neighbourhood conventions.
 
-## Part 6.2 Autoencoders (pp. 203–209)
+## Part 6.2 Autoencoders (pp. 223–229)
 1. **Linear AE = PCA (6.2.2)** — tied-weight $2\to1\to2$ AE on seeded correlated data: drag $\mathbf w$, reconstruction-MSE curve over the angle, gradient descent lands on PCA's $U_1$ with error $\lambda_2$.
 2. **Sparse KL penalty (6.2.4)** — Bernoulli KL($\rho\|\hat\rho$) curve; opens at 0.05 / 0.20 → 0.094.
 3. **Reparameterization (6.2.5)** — $q(z\mid x)=\mathcal N(\mu,\sigma^2)$ against the prior; drag/resample $\epsilon$; opens at $\mu=1,\sigma=0.5,\epsilon=-0.4$ → $z=0.8$, KL 0.818.
