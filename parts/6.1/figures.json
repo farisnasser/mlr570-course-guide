@@ -1,0 +1,13 @@
+[
+ {"id": "raw", "page": 187, "rect": [114, 57, 481, 237], "label": "Raw unlabeled points (left) and the three groups k-means discovers with their centroids (right)"},
+ {"id": "km0", "page": 191, "rect": [201, 102, 394, 324], "label": "The ten points with initial centers (1, 1) and (5, 7) and the first assignment"},
+ {"id": "km1", "page": 192, "rect": [201, 99, 394, 321], "label": "After the first update: x7 switches to C1"},
+ {"id": "km2", "page": 192, "rect": [201, 404, 394, 626], "label": "After the second update: centroids (2.2, 2.7) and (6.0, 7.2)"},
+ {"id": "shapes", "page": 193, "rect": [161, 352, 434, 473], "label": "k-means with k = 2 on concentric circles and on two moons: the cut is a straight bisector"},
+ {"id": "init", "page": 194, "rect": [147, 57, 448, 199], "label": "Bad random seeds all in one group versus k-means++ seeds, and the converged centroids"},
+ {"id": "medoid", "page": 194, "rect": [113, 605, 482, 649], "label": "Points 1, 2, 3, 100: the mean 26.5 is dragged by the outlier, the medoid stays at 2"},
+ {"id": "kernel", "page": 196, "rect": [143, 245, 452, 362], "label": "Nested rings in input space become separable by one cut on the squared norm"},
+ {"id": "dbscan", "page": 199, "rect": [128, 252, 468, 472], "label": "DBSCAN case 3: core points B, C, D with epsilon = 8 circles, border points A and E"},
+ {"id": "kdist", "page": 200, "rect": [91, 141, 504, 340], "label": "Sorted 4-distance plot with a candidate epsilon near the knee"},
+ {"id": "density", "page": 200, "rect": [168, 578, 427, 713], "label": "A dense cluster, a sparse cluster and noise"}
+]

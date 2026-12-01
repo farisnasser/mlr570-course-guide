@@ -15,7 +15,7 @@ export const EXAMS = [
       { q: 2, pts: 50, topic: 'Least squares, weighted least squares, variances, rank, MLE', parts: ['3.2', '1.2', '1.1'] },
       { q: 3, pts: 35, topic: 'Decision tree with information gain; accuracy, precision, recall, F1', parts: ['4.1', '2.3'] },
       { q: 4, pts: 28, topic: 'CNN output size and operation count as K grows', parts: ['5.1'] },
-      { q: 5, pts: 40, topic: 'K-means and DBSCAN', parts: [] },
+      { q: 5, pts: 40, topic: 'K-means and DBSCAN', parts: ['6.1'] },
     ],
   },
 ];

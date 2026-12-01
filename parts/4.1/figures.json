@@ -1,11 +1,11 @@
 [
- {"id": "hand-tree", "page": 124, "rect": [101, 533, 494, 722], "label": "The hand-built Play Tennis tree: Outlook at the root; Sunny splits on Temperature (Mild then on Humidity), Overcast is Yes, Rain splits on Wind"},
- {"id": "entropy-curve", "page": 127, "rect": [130, 468, 465, 614], "label": "Binary entropy H(p) against p: 0 at p = 0 and p = 1, maximum 1 at p = 0.5, Play Tennis root at 0.940"},
- {"id": "root-gains", "page": 130, "rect": [120, 83, 475, 160], "label": "Information gain of each root candidate: Outlook 0.247, Humidity 0.151, Wind 0.048, Temperature 0.029"},
- {"id": "id3-tree", "page": 131, "rect": [140, 443, 456, 587], "label": "The ID3 tree: Outlook at the root, Sunny splits on Humidity, Overcast is Yes, Rain splits on Wind"},
- {"id": "threshold-line", "page": 133, "rect": [286, 232, 521, 293], "label": "The five temperatures on a number line with the candidate threshold 21.4 between the last Yes and the first No"},
- {"id": "axis-cuts", "page": 133, "rect": [211, 540, 384, 673], "label": "Two axis-aligned cuts carving the plane into three rectangles"},
- {"id": "gini-entropy", "page": 134, "rect": [132, 422, 463, 567], "label": "Shannon entropy H(p) and Gini 2p(1-p) against p: both zero at the ends and largest at p = 0.5"},
- {"id": "prune-overfit", "page": 136, "rect": [169, 57, 426, 175], "label": "Pruned tree ignores one noisy point; the overfit tree adds four extra cuts to isolate it"},
- {"id": "xor-split", "page": 137, "rect": [398, 187, 498, 284], "label": "The four XOR points: no single axis-aligned cut separates the classes"}
+ {"id": "hand-tree", "page": 125, "rect": [101, 533, 494, 722], "label": "The hand-built Play Tennis tree: Outlook at the root; Sunny splits on Temperature (Mild then on Humidity), Overcast is Yes, Rain splits on Wind"},
+ {"id": "entropy-curve", "page": 128, "rect": [130, 468, 465, 614], "label": "Binary entropy H(p) against p: 0 at p = 0 and p = 1, maximum 1 at p = 0.5, Play Tennis root at 0.940"},
+ {"id": "root-gains", "page": 131, "rect": [120, 83, 475, 160], "label": "Information gain of each root candidate: Outlook 0.247, Humidity 0.151, Wind 0.048, Temperature 0.029"},
+ {"id": "id3-tree", "page": 132, "rect": [140, 443, 456, 587], "label": "The ID3 tree: Outlook at the root, Sunny splits on Humidity, Overcast is Yes, Rain splits on Wind"},
+ {"id": "threshold-line", "page": 134, "rect": [286, 232, 521, 293], "label": "The five temperatures on a number line with the candidate threshold 21.4 between the last Yes and the first No"},
+ {"id": "axis-cuts", "page": 134, "rect": [211, 540, 384, 673], "label": "Two axis-aligned cuts carving the plane into three rectangles"},
+ {"id": "gini-entropy", "page": 135, "rect": [132, 422, 463, 567], "label": "Shannon entropy H(p) and Gini 2p(1-p) against p: both zero at the ends and largest at p = 0.5"},
+ {"id": "prune-overfit", "page": 137, "rect": [169, 57, 426, 175], "label": "Pruned tree ignores one noisy point; the overfit tree adds four extra cuts to isolate it"},
+ {"id": "xor-split", "page": 138, "rect": [398, 187, 498, 284], "label": "The four XOR points: no single axis-aligned cut separates the classes"}
 ]

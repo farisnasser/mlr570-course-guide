@@ -1,6 +1,6 @@
 # Visual plan — MLR570 Course Guide
 
-Source: `reference/MLR570_Course_Notes.pdf` (184 pp., 5 chapters / 12 parts). Read in full before planning.
+Source: `reference/MLR570_Course_Notes.pdf` (209 pp., 6 chapters / 14 parts). Read in full before planning.
 
 Rules every visual follows
 - Adds no information. Labels, captions and readouts use only the notes' own terms, symbols and numbers; one caption line says what to drag.
@@ -118,3 +118,14 @@ boundaries), Mathigon (step-by-step reveals).
 2. **Pooling (5.1.8)** — the notes' $4\times4$ slice; max ↔ average, window/stride; hover a cell to see its window (6 8 / 3 4; 3.25 5.25 / 2 2).
 3. **Receptive field (5.1.13 VGG)** — $n$ stacked $3\times3$ layers and dilation; covered input cells per layer; $(2n+1)^2$ and $18C^2$ vs $25C^2$.
 4. **Shape and parameter tracker (5.1.12, 5.1.14)** — the notes' end-to-end, worked, AlexNet conv 1 and FC-as-conv stacks drawn as volumes; change $K,F,S,P$ (896, 18,496, 4096, 448, 34,944).
+
+## Part 6.1 Clustering (pp. 186–202)
+1. **k-means stepper (6.1.3–6.1.4)** — the notes' ten points from $\mathbf z^{(0)}=(1,1),(5,7)$; alternate assign/update (WCSS 77.25 → 65.52 → 63.82, $\mathbf z^{(2)}=(2.2,2.7),(6.0,7.2)$), run to convergence (43.12), drag centroids; perpendicular-bisector boundary drawn live.
+2. **k-means++ seeding (6.1.5)** — seeded blobs; click seed 1, dot size = $D(\mathbf x)^2/\sum D^2$, sample the next seeds.
+3. **Mean vs medoid (6.1.6)** — {1, 2, 3, 100} with a draggable outlier; mean 26.5, medoid 2 or 3, total-distance readout.
+4. **DBSCAN (6.1.8–6.1.9)** — the six points, $\epsilon$/minPts sliders, Case 1/2/3 presets, core/border/noise, $\epsilon$ circles, both neighbourhood conventions.
+
+## Part 6.2 Autoencoders (pp. 203–209)
+1. **Linear AE = PCA (6.2.2)** — tied-weight $2\to1\to2$ AE on seeded correlated data: drag $\mathbf w$, reconstruction-MSE curve over the angle, gradient descent lands on PCA's $U_1$ with error $\lambda_2$.
+2. **Sparse KL penalty (6.2.4)** — Bernoulli KL($\rho\|\hat\rho$) curve; opens at 0.05 / 0.20 → 0.094.
+3. **Reparameterization (6.2.5)** — $q(z\mid x)=\mathcal N(\mu,\sigma^2)$ against the prior; drag/resample $\epsilon$; opens at $\mu=1,\sigma=0.5,\epsilon=-0.4$ → $z=0.8$, KL 0.818.
