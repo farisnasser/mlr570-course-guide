@@ -75,6 +75,8 @@ function apply() {
   world.style.transform = `translate(${view.x}px,${view.y}px) scale(${view.s})`;
   world.classList.toggle('far', view.s < 0.28);
   world.classList.toggle('very-far', view.s < 0.1);
+  world.style.setProperty('--zm', Math.max(1, 0.55 / view.s).toFixed(3));   // group labels stay readable zoomed out
+  world.style.setProperty('--ew', Math.max(3, 1.6 / view.s).toFixed(1) + 'px');  // edges keep >= 1.6 px on screen
 }
 function animate(on) {
   world.classList.toggle('anim', on);
@@ -232,7 +234,7 @@ function drawEdges() {
     if (e.toEnd !== 'none') {                 // arrowhead pointing into the target side
       const L = 18, W = 9, dx = -n2[0], dy = -n2[1];
       const bx = q[0] - dx * L, by = q[1] - dy * L;
-      paths += `<path d="M${q} L${bx - dy * W},${by + dx * W} L${bx + dy * W},${by - dx * W} Z" fill="${col}" stroke="${col}"/>`;
+      paths += `<path d="M${q} L${bx - dy * W},${by + dx * W} L${bx + dy * W},${by - dx * W} Z" style="fill:${col}" stroke="${col}"/>`;
     }
     if (e.label) {
       const t = 0.5, u = 1 - t;

@@ -56,6 +56,11 @@
 #world.far .cv-body > :not(h1):not(h2):not(h3) { visibility: hidden; }
 #world.far .cv-elabel { visibility: hidden; }
 #world.very-far .cv-body { visibility: hidden; }
+#world.far .cv-glabel { transform: scale(var(--zm, 1)); background: rgba(16,18,24,.85); }
+#world.very-far .cv-group:not(.chapter) > .cv-glabel { visibility: hidden; }
+#world.far:not(.very-far) .cv-group.chapter > .cv-glabel { transform: translateY(calc(-40px * var(--zm, 1))) scale(var(--zm, 1)); }
+#world.far .cv-card:not([data-color]) { background: #2a2e39; }
+#world.far #edges path { stroke-width: var(--ew, 3px); }
 
 /* chrome */
 .map-top { position: fixed; top: 0; left: 0; right: 0; display: flex; align-items: center; gap: 10px;
