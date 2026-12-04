@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MLR 570 Final Map</title>
+<meta name="description" content="The whole MLR570 course on one canvas: derivations and formulas from the notes, the notes' own diagrams, and the links between topics.">
+<meta name="theme-color" content="#0b0e1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0e1a'/%3E%3Crect x='5' y='6' width='9' height='7' rx='2' fill='%235fe0b0'/%3E%3Crect x='18' y='19' width='9' height='7' rx='2' fill='%23ff7a59'/%3E%3Cpath d='M14 10 C20 10 16 22 18 22' stroke='%23b28cff' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="src/theme.css">
+<link rel="stylesheet" href="src/map.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script type="module" src="src/map.js"></script>
+</head>
+<body class="map-page">
+<div id="viewport" tabindex="0" aria-label="Course map canvas: drag to move, scroll or pinch to zoom">
+  <div id="world"></div>
+</div>
+
+<header class="map-top">
+  <a class="map-brand" href="index.html" title="Back to the course guide"><span>MLR 570</span><b>Final Map</b></a>
+  <div class="map-tools" role="toolbar" aria-label="Map controls">
+    <button id="b-sections" class="mt-btn" aria-haspopup="true" aria-expanded="false">Sections</button>
+    <button id="b-present" class="mt-btn mt-accent" title="Step through every card in the order of the notes (→ / ←)">Present</button>
+    <button id="b-fit" class="mt-btn" title="Show the whole map (F)">Fit</button>
+    <button id="b-out" class="mt-btn mt-ic" title="Zoom out (−)" aria-label="Zoom out">−</button>
+    <button id="b-in" class="mt-btn mt-ic" title="Zoom in (+)" aria-label="Zoom in">+</button>
+  </div>
+</header>
+
+<nav id="sections" class="map-menu" hidden></nav>
+
+<article id="reader" class="map-reader" hidden></article>
+
+<div id="present-bar" class="present-bar" hidden>
+  <button id="p-prev" class="mt-btn mt-ic" aria-label="Previous card">←</button>
+  <span id="p-count" class="mono"></span>
+  <button id="p-next" class="mt-btn mt-ic" aria-label="Next card">→</button>
+  <button id="p-exit" class="mt-btn" aria-label="Exit presentation">Exit</button>
+</div>
+
+<div id="loading" class="map-loading">Loading the map…</div>
+<div id="hint" class="map-hint" hidden>Drag to move · scroll or pinch to zoom · click a card to focus it</div>
+</body>
+</html>

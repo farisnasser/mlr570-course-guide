@@ -284,6 +284,7 @@
 .top-nav a.on { color: var(--ink); background: var(--panel-solid); box-shadow: inset 0 0 0 1px var(--line); }
 @media (max-width: 560px) { .top-nav a { padding: 6px 7px; font-size: 12px; } .top-nav { margin-left: 0; gap: 0; } }
 @media (max-width: 400px) { .top-nav a[data-short] { font-size: 0; } .top-nav a[data-short]::after { content: attr(data-short); font-size: 12px; } }
+@media (max-width: 400px) { .rail-btn ~ .top-prog { display: none; } } /* part pages: room for the Final map link */
 
 /* ---- PDF viewer ---- */
 .pdf-page { background: #070912; }
