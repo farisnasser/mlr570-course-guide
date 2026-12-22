@@ -1,0 +1,713 @@
+{
+ "pages": 118,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Intelligent Agents & Problem Solving",
+   "page": 6,
+   "parts": [
+    {
+     "id": "1.1",
+     "title": "Intelligent Agents and Environments",
+     "page": 6,
+     "sections": [
+      {
+       "n": "1.1.1",
+       "title": "What AI Is Actually Studying",
+       "page": 6
+      },
+      {
+       "n": "1.1.2",
+       "title": "The Structure of an Agent",
+       "page": 7
+      },
+      {
+       "n": "1.1.3",
+       "title": "Describing the Environment: Five Questions",
+       "page": 8
+      },
+      {
+       "n": "1.1.4",
+       "title": "Classifying Real Environments",
+       "page": 9
+      },
+      {
+       "n": "1.1.5",
+       "title": "Types of Agent Programs",
+       "page": 10
+      },
+      {
+       "n": "1.1.6",
+       "title": "Where Every Chapter Fits",
+       "page": 11
+      },
+      {
+       "n": "1.1.7",
+       "title": "Quick Reference",
+       "page": 11
+      }
+     ],
+     "end": 12
+    },
+    {
+     "id": "1.2",
+     "title": "Problem Formulation and Search Basics",
+     "page": 13,
+     "sections": [
+      {
+       "n": "1.2.1",
+       "title": "From a Goal to a Search Problem",
+       "page": 13
+      },
+      {
+       "n": "1.2.2",
+       "title": "The Five Items That Define a Search Problem",
+       "page": 14
+      },
+      {
+       "n": "1.2.3",
+       "title": "Formulating the Classic Problems",
+       "page": 15
+      },
+      {
+       "n": "1.2.4",
+       "title": "The Problem as a Data Structure",
+       "page": 17
+      },
+      {
+       "n": "1.2.5",
+       "title": "Searching Offline: Frontier and Explored",
+       "page": 17
+      },
+      {
+       "n": "1.2.6",
+       "title": "Tree Search vs. Graph Search",
+       "page": 18
+      },
+      {
+       "n": "1.2.7",
+       "title": "Nodes vs. States",
+       "page": 19
+      },
+      {
+       "n": "1.2.8",
+       "title": "A Full Tree-Search Trace",
+       "page": 20
+      },
+      {
+       "n": "1.2.9",
+       "title": "Quick Reference",
+       "page": 20
+      }
+     ],
+     "end": 22
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Search Strategies",
+   "page": 23,
+   "parts": [
+    {
+     "id": "2.1",
+     "title": "Uninformed Search",
+     "page": 23,
+     "sections": [
+      {
+       "n": "2.1.1",
+       "title": "How to Grade a Search Strategy",
+       "page": 23
+      },
+      {
+       "n": "2.1.2",
+       "title": "The Frontier Decides the Strategy",
+       "page": 24
+      },
+      {
+       "n": "2.1.3",
+       "title": "Breadth-First Search (BFS)",
+       "page": 24
+      },
+      {
+       "n": "2.1.4",
+       "title": "Uniform Cost Search (Dijkstra's Algorithm)",
+       "page": 26
+      },
+      {
+       "n": "2.1.5",
+       "title": "Depth-First Search (DFS)",
+       "page": 28
+      },
+      {
+       "n": "2.1.6",
+       "title": "Depth-Limited Search (DLS)",
+       "page": 29
+      },
+      {
+       "n": "2.1.7",
+       "title": "Iterative Deepening Search (IDS)",
+       "page": 30
+      },
+      {
+       "n": "2.1.8",
+       "title": "The Comparison Table",
+       "page": 30
+      },
+      {
+       "n": "2.1.9",
+       "title": "All Strategies on One Graph",
+       "page": 31
+      },
+      {
+       "n": "2.1.10",
+       "title": "BFS as a Tool: Counting Islands",
+       "page": 32
+      },
+      {
+       "n": "2.1.11",
+       "title": "Quick Reference",
+       "page": 32
+      }
+     ],
+     "end": 33
+    },
+    {
+     "id": "2.2",
+     "title": "Informed (Heuristic) Search",
+     "page": 34,
+     "sections": [
+      {
+       "n": "2.2.1",
+       "title": "The Heuristic Function",
+       "page": 34
+      },
+      {
+       "n": "2.2.2",
+       "title": "Greedy Best-First Search",
+       "page": 35
+      },
+      {
+       "n": "2.2.3",
+       "title": "A* Search",
+       "page": 37
+      },
+      {
+       "n": "2.2.4",
+       "title": "Admissibility: Never Overestimate",
+       "page": 39
+      },
+      {
+       "n": "2.2.5",
+       "title": "Consistency: The Triangle Inequality",
+       "page": 41
+      },
+      {
+       "n": "2.2.6",
+       "title": "Properties of A*",
+       "page": 42
+      },
+      {
+       "n": "2.2.7",
+       "title": "Designing Heuristics: the 8-Puzzle",
+       "page": 43
+      },
+      {
+       "n": "2.2.8",
+       "title": "Quick Reference",
+       "page": 43
+      }
+     ],
+     "end": 44
+    },
+    {
+     "id": "2.3",
+     "title": "Beyond Classical Search: Local Search",
+     "page": 45,
+     "sections": [
+      {
+       "n": "2.3.1",
+       "title": "When the Path Doesn't Matter",
+       "page": 45
+      },
+      {
+       "n": "2.3.2",
+       "title": "Hill Climbing",
+       "page": 46
+      },
+      {
+       "n": "2.3.3",
+       "title": "Where Hill Climbing Gets Stuck",
+       "page": 47
+      },
+      {
+       "n": "2.3.4",
+       "title": "Worked Example: Hill Climbing the 8-Puzzle (HW1)",
+       "page": 48
+      },
+      {
+       "n": "2.3.5",
+       "title": "Stochastic Hill Climbing",
+       "page": 49
+      },
+      {
+       "n": "2.3.6",
+       "title": "Random-Restart Hill Climbing",
+       "page": 49
+      },
+      {
+       "n": "2.3.7",
+       "title": "Simulated Annealing",
+       "page": 50
+      },
+      {
+       "n": "2.3.8",
+       "title": "Local Beam Search",
+       "page": 51
+      },
+      {
+       "n": "2.3.9",
+       "title": "Genetic Algorithms",
+       "page": 51
+      },
+      {
+       "n": "2.3.10",
+       "title": "Comparing the Local Search Methods",
+       "page": 53
+      },
+      {
+       "n": "2.3.11",
+       "title": "Quick Reference",
+       "page": 53
+      }
+     ],
+     "end": 55
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Constraint Satisfaction Problems",
+   "page": 56,
+   "parts": [
+    {
+     "id": "3.1",
+     "title": "Constraint Satisfaction Problems",
+     "page": 56,
+     "sections": [
+      {
+       "n": "3.1.1",
+       "title": "What a CSP Is",
+       "page": 56
+      },
+      {
+       "n": "3.1.2",
+       "title": "Types of Constraints",
+       "page": 57
+      },
+      {
+       "n": "3.1.3",
+       "title": "The Constraint Graph",
+       "page": 57
+      },
+      {
+       "n": "3.1.4",
+       "title": "Where CSPs Show Up",
+       "page": 58
+      },
+      {
+       "n": "3.1.5",
+       "title": "A CSP as a Search Problem",
+       "page": 58
+      },
+      {
+       "n": "3.1.6",
+       "title": "Backtracking Search",
+       "page": 59
+      },
+      {
+       "n": "3.1.7",
+       "title": "Which Variable Next? MRV and the Degree Heuristic",
+       "page": 60
+      },
+      {
+       "n": "3.1.8",
+       "title": "Forward Checking",
+       "page": 61
+      },
+      {
+       "n": "3.1.9",
+       "title": "Two Fully Traced Examples",
+       "page": 61
+      },
+      {
+       "n": "3.1.10",
+       "title": "Arc Consistency and AC-3",
+       "page": 63
+      },
+      {
+       "n": "3.1.11",
+       "title": "Worked Example: Scheduling the Speakers (HW2)",
+       "page": 65
+      },
+      {
+       "n": "3.1.12",
+       "title": "Quick Reference",
+       "page": 66
+      }
+     ],
+     "end": 67
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Adversarial Search & Games",
+   "page": 68,
+   "parts": [
+    {
+     "id": "4.1",
+     "title": "Games and Minimax",
+     "page": 68,
+     "sections": [
+      {
+       "n": "4.1.1",
+       "title": "Games vs. Search Problems",
+       "page": 68
+      },
+      {
+       "n": "4.1.2",
+       "title": "MAX, MIN and the Formal Definition of a Game",
+       "page": 68
+      },
+      {
+       "n": "4.1.3",
+       "title": "The Game Tree and the Minimax Value",
+       "page": 69
+      },
+      {
+       "n": "4.1.4",
+       "title": "The Minimax Algorithm",
+       "page": 70
+      },
+      {
+       "n": "4.1.5",
+       "title": "Worked Example: the Lecture Tree",
+       "page": 70
+      },
+      {
+       "n": "4.1.6",
+       "title": "Worked Example 1 (Classwork, Question 1)",
+       "page": 71
+      },
+      {
+       "n": "4.1.7",
+       "title": "Worked Example 2 (Classwork, Question 2)",
+       "page": 72
+      },
+      {
+       "n": "4.1.8",
+       "title": "Worked Example 3: a Leaf Called x (HW2, Q6\u20137)",
+       "page": 72
+      },
+      {
+       "n": "4.1.9",
+       "title": "Properties of Minimax",
+       "page": 73
+      },
+      {
+       "n": "4.1.10",
+       "title": "Quick Reference",
+       "page": 73
+      }
+     ],
+     "end": 74
+    },
+    {
+     "id": "4.2",
+     "title": "Alpha-Beta Pruning, Cut-offs & Expectimax",
+     "page": 75,
+     "sections": [
+      {
+       "n": "4.2.1",
+       "title": "The Pruning Idea",
+       "page": 75
+      },
+      {
+       "n": "4.2.2",
+       "title": " and ",
+       "page": 76
+      },
+      {
+       "n": "4.2.3",
+       "title": "The Algorithm",
+       "page": 76
+      },
+      {
+       "n": "4.2.4",
+       "title": "Worked Example 1 (Classwork, Question 1)",
+       "page": 77
+      },
+      {
+       "n": "4.2.5",
+       "title": "Worked Example 2: the Lecture Tree",
+       "page": 78
+      },
+      {
+       "n": "4.2.6",
+       "title": "Worked Example 3 (Classwork, Question 2)",
+       "page": 78
+      },
+      {
+       "n": "4.2.7",
+       "title": "Worked Example 4: a MIN Root (HW2, Q8\u20139)",
+       "page": 79
+      },
+      {
+       "n": "4.2.8",
+       "title": "Designing a Prune (Classwork, Question 3)",
+       "page": 80
+      },
+      {
+       "n": "4.2.9",
+       "title": "Move Ordering",
+       "page": 81
+      },
+      {
+       "n": "4.2.10",
+       "title": "Real-Time Decisions: Cut-offs and Evaluation Functions",
+       "page": 81
+      },
+      {
+       "n": "4.2.11",
+       "title": "Expectimax: When the Opponent Plays at Random",
+       "page": 82
+      },
+      {
+       "n": "4.2.12",
+       "title": "Quick Reference",
+       "page": 82
+      }
+     ],
+     "end": 84
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Reasoning Under Uncertainty",
+   "page": 85,
+   "parts": [
+    {
+     "id": "5.1",
+     "title": "Probability for AI",
+     "page": 85,
+     "sections": [
+      {
+       "n": "5.1.1",
+       "title": "Why an Agent Needs Probability",
+       "page": 85
+      },
+      {
+       "n": "5.1.2",
+       "title": "Random Variables and Distributions",
+       "page": 85
+      },
+      {
+       "n": "5.1.3",
+       "title": "The Joint Distribution",
+       "page": 86
+      },
+      {
+       "n": "5.1.4",
+       "title": "Marginal Probability: Summing Out",
+       "page": 86
+      },
+      {
+       "n": "5.1.5",
+       "title": "Conditional Probability",
+       "page": 87
+      },
+      {
+       "n": "5.1.6",
+       "title": "The Normalization Trick",
+       "page": 88
+      },
+      {
+       "n": "5.1.7",
+       "title": "The Product Rule and the Chain Rule",
+       "page": 88
+      },
+      {
+       "n": "5.1.8",
+       "title": "Probabilistic Inference by Enumeration",
+       "page": 89
+      },
+      {
+       "n": "5.1.9",
+       "title": "Bayes' Rule",
+       "page": 90
+      },
+      {
+       "n": "5.1.10",
+       "title": "Independence",
+       "page": 91
+      },
+      {
+       "n": "5.1.11",
+       "title": "Conditional Independence",
+       "page": 92
+      },
+      {
+       "n": "5.1.12",
+       "title": "Exam Pattern: Rewriting a Conditional (HW3, Q1)",
+       "page": 93
+      },
+      {
+       "n": "5.1.13",
+       "title": "Quick Reference",
+       "page": 93
+      }
+     ],
+     "end": 93
+    },
+    {
+     "id": "5.2",
+     "title": "Naive Bayes",
+     "page": 94,
+     "sections": [
+      {
+       "n": "5.2.1",
+       "title": "The Toolbox",
+       "page": 94
+      },
+      {
+       "n": "5.2.2",
+       "title": "The Naive Bayes Model",
+       "page": 95
+      },
+      {
+       "n": "5.2.3",
+       "title": "Deriving the Joint and the Posterior",
+       "page": 95
+      },
+      {
+       "n": "5.2.4",
+       "title": "How Many Numbers Does It Need?",
+       "page": 96
+      },
+      {
+       "n": "5.2.5",
+       "title": "Worked Example: the 2-Test Cancer Problem",
+       "page": 96
+      },
+      {
+       "n": "5.2.6",
+       "title": "Learning the Tables from Data",
+       "page": 97
+      },
+      {
+       "n": "5.2.7",
+       "title": "Missing Features",
+       "page": 98
+      },
+      {
+       "n": "5.2.8",
+       "title": "Worked Example: a Spam Filter (Classwork)",
+       "page": 98
+      },
+      {
+       "n": "5.2.9",
+       "title": "The Zero-Count Problem and Laplace Smoothing",
+       "page": 99
+      },
+      {
+       "n": "5.2.10",
+       "title": "Naive Bayes in Practice",
+       "page": 100
+      },
+      {
+       "n": "5.2.11",
+       "title": "Worked Example: Which Coin Was Drawn?",
+       "page": 101
+      },
+      {
+       "n": "5.2.12",
+       "title": "Quick Reference",
+       "page": 101
+      }
+     ],
+     "end": 101
+    },
+    {
+     "id": "5.3",
+     "title": "Bayesian Networks",
+     "page": 102,
+     "sections": [
+      {
+       "n": "5.3.1",
+       "title": "What a Bayesian Network Is",
+       "page": 102
+      },
+      {
+       "n": "5.3.2",
+       "title": "The Joint Distribution of a Network",
+       "page": 103
+      },
+      {
+       "n": "5.3.3",
+       "title": "Example: the Burglary Alarm",
+       "page": 103
+      },
+      {
+       "n": "5.3.4",
+       "title": "Counting Parameters",
+       "page": 104
+      },
+      {
+       "n": "5.3.5",
+       "title": "Reading a Network: Exam Patterns",
+       "page": 105
+      },
+      {
+       "n": "5.3.6",
+       "title": "Three Basic Structures and Explaining Away",
+       "page": 105
+      },
+      {
+       "n": "5.3.7",
+       "title": "D-Separation: Deciding Conditional Independence",
+       "page": 106
+      },
+      {
+       "n": "5.3.8",
+       "title": "Exact Inference by Enumeration",
+       "page": 109
+      },
+      {
+       "n": "5.3.9",
+       "title": "Variable Elimination",
+       "page": 110
+      },
+      {
+       "n": "5.3.10",
+       "title": "More Exact Inference (Homework and Classwork)",
+       "page": 111
+      },
+      {
+       "n": "5.3.11",
+       "title": "Approximate Inference by Sampling",
+       "page": 113
+      },
+      {
+       "n": "5.3.12",
+       "title": "Quick Reference",
+       "page": 117
+      }
+     ],
+     "end": 118
+    }
+   ]
+  }
+ ]
+}
